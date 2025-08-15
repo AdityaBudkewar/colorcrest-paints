@@ -1,0 +1,14 @@
+.hero-section {
+    height: 200%;
+    background: url('./Images/herobackground3.jpg') no-repeat center center/cover;
+    color: black;
+}
+
+.hero-section h1, .hero-section p {
+    color: black;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
